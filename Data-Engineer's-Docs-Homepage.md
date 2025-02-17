@@ -6,7 +6,7 @@ This repository (or Wiki) centralizes all documentation related to our Data Engi
 
 ## Table of Contents
 
-1. [**Getting Started**](./01-getting-started/)
+1. [**Getting Started**](./01-%E2%80%90-Getting-Started/)
    - [Developer Setup](./01-getting-started/developer-setup.md)  
      Covers required tools, environment configuration, and automation hooks.
    - [GitHub Wiki and Pages](./01-getting-started/github-wiki-and-pages.md)  
