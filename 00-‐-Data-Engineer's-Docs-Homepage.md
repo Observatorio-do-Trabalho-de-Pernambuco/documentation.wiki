@@ -20,17 +20,3 @@ Welcome to our Data Engineer's Wiki! This space centralizes all documentation re
    - **What’s inside?** A team reading catalog, suggestions for best practices, and any miscellaneous guidelines not covered in the other sections.
 
 ---
-
-## How to Contribute
-
-- **Option 1: Via Git**
-  1. Clone the Wiki ([learn how here](https://docs.github.com/en/enterprise-server@3.0/github/building-a-strong-community/editing-wiki-content#cloning-wikis-to-your-computer)).
-  2. Create a branch (e.g., `feature/wiki-update-xyz`).
-  3. Make edits in the corresponding Markdown pages.
-  4. Push your changes or open a Pull Request (if your team uses PRs for Wiki).
-
-- **Option 2: In GitHub Console**
-  1. Open the [Wiki](../../wiki) in GitHub.
-  2. Choose the page you want to edit.
-  3. Click the “Edit” pencil icon (top right).
-  4. Commit your changes.
