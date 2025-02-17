@@ -16,7 +16,9 @@ Welcome to our Data Engineer's Wiki! This space centralizes all documentation re
    - **What’s inside?** Approaches to defining database schemas (DDLs), maintaining a data catalog, and establishing a consistent SQL style and formatting.
 5. [Project Structure](05%20-%20Project%20Structure)  
    - **What’s inside?** Instructions for setting up README files, organizing folders, and ensuring production-ready scripts (logging, error handling, style conventions).
-6. [Additional References](06%20-%20Additional%20References)  
-   - **What’s inside?** A team reading catalog, suggestions for best practices, and any miscellaneous guidelines not covered in the other sections.
+6. [Common General Best Practices](06%20-%20Common%20General%20Best%20Practices)  
+   - **What’s inside?** High-level guidelines, best coding practices, architecture considerations, and any other cross-cutting principles.
+7. [Team Reading Catalog](07%20-%20Team%20Reading%20Catalog)  
+   - **What’s inside?** A curated list of recommended books, articles, courses, and additional learning resources for continuous improvement.
 
 ---
