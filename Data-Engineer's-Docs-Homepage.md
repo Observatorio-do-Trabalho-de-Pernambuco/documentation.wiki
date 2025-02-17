@@ -1,164 +1,68 @@
 # Data Engineer's Documentation
 
-Welcome to the Data Engineer's Docs. Below you will find links to various sections, each covering essential data engineering practices. These sections serve as a framework, and the details will be elaborated upon as the team reaches a consensus.
-
-## Sections
-
-- [Notebooks' Layouts](Notebooks-Layouts.md)
-- [Scripts Common Practices](Scripts-Common-Practices.md)
-- [Branch Naming](Branch-Naming.md)
-- [Commit Messages](Commit-Messages.md)
-- [Notebook Structure](Notebook-Structure.md)
-- [DDLs (Data Definition Language)](DDLs.md)
-- [Scripts Development](Scripts-Development.md)
-- [Code Documentation](Code-Documentation.md)
-- [README Structure](README-Structure.md)
-- [Team Reading Catalog](Team-Reading-Catalog.md)
-- [GitHub Wiki and Pages](GitHub-Wiki-and-Pages.md)
-- [Developer Setup](Developer-Setup.md)
-- [SQL Convention](SQL-Convention.md)
+This repository (or Wiki) centralizes all documentation related to our Data Engineering practices. Use the table of contents below to navigate each topic. Updates will be made as the team refines these processes and conventions.
 
 ---
 
-## [Branch Naming](Branch-Naming.md)
+## Table of Contents
 
-### Standard Naming Conventions
-- Use prefixes for clarity: `feature/`, `bugfix/`, `release/`
-- Ensure branch names reflect purpose clearly
+1. **Getting Started**
+   - [Developer Setup](./01-getting-started/developer-setup.md)  
+     Covers required tools, environment configuration, and automation hooks.
+   - [GitHub Wiki and Pages](./01-getting-started/github-wiki-and-pages.md)  
+     Explains how to structure and maintain our GitHub Wiki or Pages for clear documentation.
 
-### Branch Lifecycle
-- Define when branches should be removed or maintained
-- Establish retention policies for feature branches
+2. **Source Control**
+   - [Branch Naming](./02-source-control/branch-naming.md)  
+     Defines naming conventions (`feature/`, `bugfix/`, `release/`) and branch lifecycle.
+   - [Commit Messages](./02-source-control/commit-messages.md)  
+     Establishes commit message standards (Conventional Commits, reference format, etc.).
 
----
+3. **Code Practices**
+   - [Notebooks Layouts](./03-code-practices/notebooks-layouts.md)  
+     Discusses how to organize exploratory notebooks and best practices for readability.
+   - [Notebook Structure](./03-code-practices/notebook-structure.md)  
+     Deep dive into sections (introduction, examples, conclusion) and code quality in notebooks.
+   - [Scripts Common Practices](./03-code-practices/scripts-common-practices.md)  
+     Outlines scripting standards, file organization, logging, and error handling.
+   - [Code Documentation](./03-code-practices/code-documentation.md)  
+     Defines docstring styles, module-level documentation, and when to update.
 
-## [Commit Messages](Commit-Messages.md)
+4. **Data Practices**
+   - [DDLs (Data Definition Language)](./04-data-practices/ddls.md)  
+     Details table creation, column definitions, and the data catalog approach.
+   - [SQL Convention](./04-data-practices/sql-convention.md)  
+     Specifies SQL style, naming rules, and examples of consistent queries.
 
-### Standard Formatting
-- Follow conventional commits format: `feat:`, `fix:`, `docs:`, etc.
-- Ensure messages are short, imperative, and descriptive
+5. **Project Structure**
+   - [README Structure](./05-project-structure/readme-structure.md)  
+     Provides guidelines for folder-level `README` files, formatting, and references.
+   - [Scripts Development](./05-project-structure/scripts-development.md)  
+     Discusses production readiness, style guides (PEP8), linting, and docstrings.
 
-### Issue and Task References
-- Decide on a citation format for referencing issues/tasks
-
----
-
-## [Notebook Structure](Notebook-Structure.md)
-
-### Purpose
-- Notebooks serve as documentation, exploratory studies, and prototyping tools
-
-### Minimum Required Sections
-- Introduction, Examples, Conclusion
-
-### Organization Guidelines
-- Define block structures and comment placement
-- Standardize naming conventions and storage locations
-
-### Code Quality in Notebooks
-- Set guidelines for maintainability and clarity
-
----
-
-## [DDLs (Data Definition Language)](DDLs.md)
-
-### Table Formalization
-- Define the structure of team tables
-
-### Column Definitions
-- Document required columns and their purposes
-
-### Data Catalog
-- Ensure proper descriptions for all tables and fields
+6. **Additional References**
+   - [Team Reading Catalog](./06-additional-references/team-reading-catalog.md)  
+     A curated list of books, articles, and other learning resources for continuous improvement.
+   - [Vanilla Suggestions](./06-additional-references/vanilla-suggestions.md)  
+     General best practices and code structures that don’t fall under a specific category.
 
 ---
 
-## [Scripts Development](Scripts-Development.md)
+## How to Contribute
 
-### Code in Production
-- Establish production-ready coding practices
+1. **Clone / Fork** the docs repository (or open the Wiki).
+2. **Create a Branch** for your changes (`feature/docs-update-xyz`).
+3. **Add or Edit** Markdown files under the relevant folder.
+4. **Submit a Pull Request** and request a review from the team.
 
-### Code Style Conventions
-- Choose a primary style guide (PEP8, linting tools)
-
-### Formatting Rules
-- Define line length, indentation, import organization
-
-### Checking Tools
-- Adopt automated tools (black, flake8, isort, etc.)
+For major structural changes, please discuss in advance with the team to maintain consistency.
 
 ---
 
-## [Code Documentation](Code-Documentation.md)
+## Notes
 
-### Docstring Style Guide
-- Follow a structured format (NumPy, Google, etc.)
-
-### Minimum Documentation Requirements
-- Description, parameters, return values
-
-### Application Scope
-- Define where documentation is required (functions, methods, classes)
-
-### Module-Level Documentation
-- Establish guidelines for documenting entire modules
+- This structure is flexible: if a topic grows too large, feel free to split it into more focused files.
+- Keep each document concise and focused on a single area of responsibility.
+- Align this documentation with our [**Branch Naming**](./02-source-control/branch-naming.md) and [**Commit Messages**](./02-source-control/commit-messages.md) to maintain clarity and collaboration.
 
 ---
-
-## [README Structure](README-Structure.md)
-
-### Folder-Level Documentation
-- Describe folder purpose, general instructions, module overview
-
-### Formatting Standard
-- Use Markdown for consistency
-
-### Additional References
-- Include links to related documentation or templates
-
----
-
-## [Team Reading Catalog](Team-Reading-Catalog.md)
-
-### Resource Compilation
-- Curate a collection of books, articles, and references
-
-### Ongoing Learning
-- Maintain an updated repository of knowledge for the team
-
----
-
-## [GitHub Wiki and Pages](GitHub-Wiki-and-Pages.md)
-
-### Documentation Framework
-- Define general sections (development guide, conventions, tutorials)
-
-### Maintenance Responsibilities
-- Assign team members to update and manage documentation
-
-### Review Integration
-- Include periodic reviews for documentation accuracy
-
----
-
-## [Developer Setup](Developer-Setup.md)
-
-### Required Tools and Versions
-- Specify necessary versions (Python, IDEs, etc.)
-
-### Environment Management
-- Establish virtual environment setup and management processes
-
-### Automation Hooks
-- Define pre-commit hooks and CI/CD automation scripts
-
----
-
-## [SQL Convention](SQL-Convention.md)
-
-### Standardization
-- Define the SQL style and formatting conventions to be used by the team
-
----
-
-Feel free to contribute and expand upon these sections as needed.
