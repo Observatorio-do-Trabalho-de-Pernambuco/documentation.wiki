@@ -1,6 +1,6 @@
 # Data Engineer's Documentation (Wiki Home)
 
-Welcome to our Data Engineer's Wiki! This space centralizes all documentation related to our data engineering workflows, best practices, and project conventions. Use the sections below to navigate through the main topics.
+Welcome to our Data Engineer's Wiki! This space centralizes all documentation related to our data engineering workflows, best practices, and project conventions. Use the sections below to navigate through the main topics. The plan is to convert this into a GitHub pages in the near future.
 
 ---
 
