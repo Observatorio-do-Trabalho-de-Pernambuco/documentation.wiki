@@ -6,7 +6,7 @@ Welcome to our Data Engineer's Wiki! This space centralizes all documentation re
 
 ## Table of Contents
 
-1. [Getting Started](01%20-%20Getting%20Started)  
+1. [Getting Started](https://github.com/Observatorio-do-Trabalho-de-Pernambuco/documentation/wiki/00--Data-Engineer's01%20-%20Getting%20Started)  
    - **What’s inside?** Essential info for new contributors, covering environment setup, required tools, and an overview of how we use GitHub Wiki or Pages.
 2. [Source Control](02%20-%20Source%20Control)  
    - **What’s inside?** Guidelines for managing branches (naming, lifecycle) and commit messages (conventional commits, referencing tasks/issues).
