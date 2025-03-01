@@ -1,7 +1,24 @@
 # 1. Getting Started
 This page covers essential information to help new contributors set up their environment and understand our documentation approach.
 
-## 1.1. Creating a development environment with `uv` from scratch
+## 1.1. Configuring git locally and cloning the GitHub repository
+With Git already installed in your machine, make sure your user and email are configured:
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "your.email@email.com"
+```
+
+### Installing the GitHub CLI
+One of the easiest ways to interact with GitHub is through their official CLI.
+Make sure you install it following the steps in the [official page](https://docs.github.com/en/github-cli/github-cli/quickstart).
+
+### Cloning the repository
+With GitHub CLI installed you can clone the team repository with:
+```bash
+gh repo clone Observatorio-do-Trabalho-de-Pernambuco/infraestrutura-de-dados
+```
+
+## 1.2. Creating a development environment with `uv` from scratch
 This session guides contributors on how to setup a local development environment.
 In order to have a reproducible development environment for the team, `uv` is used to manage local Python environments. `uv` is a fast, dependency resolver and Python environment manager written in Rust.
 
@@ -77,7 +94,7 @@ The `uv sync` command will:
 | Install dependencies | `uv sync` | Installs dependencies from pyproject.toml to your environment |
 | Run a command | `uv run ` | Runs a command in the virtual environment |
 
-## 1.2. Checking code quality with `ruff`
+## 1.3. Checking code quality with `ruff`
 `ruff` can be used as a linter and formatter, replacing libraries like `flake8`, `isort`, and `black`. It's suggested that you install `ruff` in your local environment, separate from the `uv` environment created above.
 ```bash
 pip install ruff
@@ -123,7 +140,8 @@ You'll see a list of conventions your code is breaking. To automatically fix iss
 ruff check --fix
 ```
 
-## 1.3. References
-- [[uv deep dive](https://www.saaspegasus.com/guides/uv-deep-dive/)](https://www.saaspegasus.com/guides/uv-deep-dive/)
-- [[uv Documentation](https://docs.astral.sh/uv/)](https://docs.astral.sh/uv/)
-- [[ruff Documentation](https://docs.astral.sh/ruff/)](https://docs.astral.sh/ruff/)
+## 1.4. References
+- [GitHub CLI quickstart](https://docs.github.com/en/github-cli/github-cli/quickstart)
+- [uv deep dive](https://www.saaspegasus.com/guides/uv-deep-dive/)](https://www.saaspegasus.com/guides/uv-deep-dive/)
+- [uv Documentation](https://docs.astral.sh/uv/)](https://docs.astral.sh/uv/)
+- [ruff Documentation](https://docs.astral.sh/ruff/)](https://docs.astral.sh/ruff/)
