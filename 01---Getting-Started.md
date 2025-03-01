@@ -142,6 +142,6 @@ ruff check --fix
 
 ## 1.4. References
 - [GitHub CLI quickstart](https://docs.github.com/en/github-cli/github-cli/quickstart)
-- [uv deep dive](https://www.saaspegasus.com/guides/uv-deep-dive/)](https://www.saaspegasus.com/guides/uv-deep-dive/)
-- [uv Documentation](https://docs.astral.sh/uv/)](https://docs.astral.sh/uv/)
-- [ruff Documentation](https://docs.astral.sh/ruff/)](https://docs.astral.sh/ruff/)
+- [uv deep dive](https://www.saaspegasus.com/guides/uv-deep-dive/)
+- [uv Documentation](https://docs.astral.sh/uv/)
+- [ruff Documentation](https://docs.astral.sh/ruff/)
