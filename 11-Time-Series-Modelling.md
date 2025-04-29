@@ -11,6 +11,13 @@ This page documents our approach to modeling the CAGED employment data, with a f
 - **Tools:** [darts](https://github.com/unit8co/darts) Python package for streamlined time series modeling.
 
 ---
+## CAGED Data Description
+
+**CAGED** (Cadastro Geral de Empregados e Desempregados) is a Brazilian government database that tracks formal employment statistics. It records monthly data on employment movements, including admissions and dismissals, providing insights into the labor market dynamics.
+
+In our modeling, we focus on the **monthly balance (saldo)**, which represents the net difference between admissions and dismissals. This saldo reflects the workforce movement and is a key indicator of employment trends in Brazil.
+
+It's important to note that there was a **methodology change** in the CAGED system, transitioning from "CAGED Antigo" to "CAGED Novo." This change affects the data's structure and reporting, which we account for in our modeling approach.
 
 ## What are SARIMA and SARIMAX?
 
@@ -48,7 +55,7 @@ This allows the model to incorporate additional explanatory information.
 
 ## Stationarity and Differencing
 
-Before fitting SARIMA-type models, **stationarity** of the time series is crucial. We tested the differentiated (differenced) series for stationarity using statistical tests and visual inspection. Differencing was applied as necessary to remove trends and seasonality, ensuring the validity of model assumptions.
+Before fitting SARIMA-type models, **stationarity** of the time series is crucial. We tested the differentiated series for stationarity using statistical tests and visual inspection. Differencing was applied as necessary to remove trends and seasonality, ensuring the validity of model assumptions.
 
 ---
 
@@ -56,10 +63,12 @@ Before fitting SARIMA-type models, **stationarity** of the time series is crucia
 
 All modeling was performed using the [darts](https://github.com/unit8co/darts) time series package, which simplifies training, prediction, and evaluation of statistical and machine learning time series models.
 
+- **Data Loading:**
+ The data was integrated using the costum query_athena_to_polars function of the our athena_utils.py module. It allows to directly load a query on athena into a polars as a lazyframe or dataframe. From there on we cleaned the data for salary outliers and continued modeling the movement of the CAGED series.
 - **Train/Test Split:**  
   The original CAGED series was split into a training and test set, with a dedicated 1-year (12 months) test horizon for model validation and comparison.
 - **Validation:**  
-  Model performance was assessed on the holdout year to ensure generalizability and prevent overfitting.
+  Model performance was assessed on the holdout year to ensure generalization and prevent over-fitting.
 
 ---
 
