@@ -39,9 +39,11 @@ Where:
 - \( m \): number of periods per season
 
 **Mathematical formulation:**
+
 $$
 \Phi_P(B^m)\phi_p(B)\nabla^d\nabla_m^D y_t = \Theta_Q(B^m)\theta_q(B)\varepsilon_t
 $$
+
 where \( \nabla^d \) is non-seasonal differencing and \( \nabla_m^D \) is seasonal differencing.
 
 ### SARIMAX: SARIMA with Exogenous Variables
