@@ -24,6 +24,7 @@ It's important to note that there was a **methodology change** in the CAGED syst
 ### SARIMA: Seasonal AutoRegressive Integrated Moving Average
 
 SARIMA extends ARIMA by explicitly modeling seasonality in a time series. The model is denoted as:
+
 $$
 SARIMA(p, d, q)(P, D, Q)_m
 $$
