@@ -46,9 +46,9 @@ where \( \nabla^d \) is non-seasonal differencing and \( \nabla_m^D \) is season
 ### SARIMAX: SARIMA with Exogenous Variables
 
 SARIMAX generalizes SARIMA by allowing external (exogenous) variables:
-$$
-y_t = \text{SARIMA terms} + \beta_1 X_{1,t} + ... + \beta_k X_{k,t} + \varepsilon_t
-$$
+
+$$ y_t = \text{SARIMA terms} + \beta_1 X_{1,t} + ... + \beta_k X_{k,t} + \varepsilon_t $$
+
 This allows the model to incorporate additional explanatory information.
 
 ---
