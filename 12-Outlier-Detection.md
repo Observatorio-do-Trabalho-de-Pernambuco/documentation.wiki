@@ -24,7 +24,6 @@ As each profession has its own salary distribution, it is not a good idea to car
 
 ### 12.3.2. Salary Progression
 
-
 When considering large time periods in the data (sets with data from at least one year) we must take into account the progression of the minimum wage value.
 
 It is expected that with each adjustment of the minimum wage the distribution of all wages will follow the new value, therefore, what was previously considered an outlier may no longer be considered an outlier or vice versa.
@@ -34,3 +33,25 @@ The strategy used to introduce this variable into the process was to perform a s
 For a month i we can define the used standart deviation value based on the previous one and the minimum wage progression (except the first).
 
 $$std_i = std_{i-1} \cdot \frac{MinWag_i}{MinWag_{i-1}}$$
+
+### 12.3.2. Cross-Referencing Data With RAIS
+
+RAIS database contains more reliable records. This can be used to check the highest valid salary for each CBO and compare with values in CAGED, any record with a salary higher than maximum in RAIS for this CBO is considered outlier.
+
+## 12.4. Microsalaries identification
+
+There are records in the CAGED database of very small salaries that should also be considered outliers.
+
+The strategies presented above focused on identifying only the outliers above the distribution, so they are not sufficient to identify these records.
+
+The proposed method for identifying these outliers is to use a combination of the average salary per CBO in the RAIS database together with the value of the minimum wage on the date of record, any records with a salary below this value will be considered an outlier.
+
+The calculation of the limit is given by the lowest value between the minimum wage and a portion (between 10% and 25%) of the average wage in the RAIS base.
+
+$$limit = min(MinWage, AVGWage \cdot proportion)$$
+
+## 12.5. Results
+
+The grouping strategy is extremely necessary to identify outliers, as each profession has its own distribution.
+
+Cross-referencing data with Rais proved to be a more efficient strategy than salary progression, providing faster processing and more reliable results.
